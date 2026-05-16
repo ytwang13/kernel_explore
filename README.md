@@ -65,6 +65,15 @@ Key code locations:
 | Open pull request | Pending |
 | Verify GitHub update | Pending | -->
 
+mv speed/third_party/fasthad ./idk/fasthad.backup
+mv speed/third_party/gemm_int8 ./idk/gemm_int8.backup
+
+git submodule add https://github.com/Dao-AILab/fast-hadamard-transform.git speed/third_party/fasthad
+git submodule add https://github.com/IST-DASLab/gemm-int8.git speed/third_party/gemm_int8
+
+git add .gitmodules speed/third_party/fasthad speed/third_party/gemm_int8
+git commit -m "Add third-party submodules"
+
 ## Acknowledgments
 
 Baseline from [QuaRot](https://github.com/spcl/QuaRot), [WSVD](https://github.com/SAI-Lab-NYU/WSVD), [gemm-int8](https://github.com/IST-DASLab/gemm-int8) and related low-precision LLM kernel work.

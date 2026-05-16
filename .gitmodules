@@ -1,0 +1,6 @@
+[submodule "speed/third_party/fasthad"]
+	path = speed/third_party/fasthad
+	url = https://github.com/Dao-AILab/fast-hadamard-transform.git
+[submodule "speed/third_party/gemm_int8"]
+	path = speed/third_party/gemm_int8
+	url = https://github.com/IST-DASLab/gemm-int8.git
